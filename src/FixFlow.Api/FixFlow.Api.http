@@ -1,0 +1,6 @@
+@FixFlow.Api_HostAddress = http://localhost:5188
+
+GET {{FixFlow.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

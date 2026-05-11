@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FixFlow.Api/FixFlow.Api.csproj" />
+    <Project Path="src/FixFlow.Blazor/FixFlow.Blazor.csproj" />
+    <Project Path="src/FixFlow.Domain/FixFlow.Domain.csproj" />
+    <Project Path="src/FixFlow.Infrastructure/FixFlow.Infrastructure.csproj" />
+  </Folder>
+</Solution>
